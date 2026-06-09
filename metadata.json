@@ -1,0 +1,8 @@
+{
+  "name": "AMB Construction",
+  "description": "Premium residential and commercial construction website with project gallery, interactive services portfolio, client testimonials, and lead inquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
